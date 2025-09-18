@@ -1,0 +1,107 @@
+/* cores da bandeira lésbica */
+:root {
+  --cor-laranja-escuro: #d62d20;
+  --cor-laranja-claro: #ff8c00;
+  --cor-rosa-medio: #e75480;
+  --cor-branco: #ffffff;
+  --cor-bege: #f1c27d;
+}
+
+/* corpo que empurra o footer pro final */
+body {
+  background: var(--cor-bege);
+}
+
+/* cabeçalho estilo */
+.header-flag {
+  background: var(--cor-rosa-medio);
+  color: var(--cor-branco);
+}
+
+/* titulo ANAVITÓRIA bem bonito */
+.title-anavitoria {
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+/* navbar customizada */
+.nav-flag-custom {
+  background-color: var(--cor-laranja-escuro)!important;
+}
+
+.nav-flag-custom .nav-link,
+.nav-flag-custom .navbar-brand {
+  color: var(--cor-branco)!important;
+}
+
+.nav-flag-custom .nav-link.active {
+  font-weight: bold;
+  color: var(--cor-rosa-medio)!important;
+}
+
+/* seção de capa de álbum */
+.album-section .album-cover {
+  width: 250px;
+  border: 5px solid var(--cor-laranja-claro);
+  border-radius: 10px;
+}
+
+/* seção de títulos */
+.section-title {
+  color: var(--cor-laranja-escuro);
+  border-bottom: 2px solid var(--cor-rosa-medio);
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* botão música */
+.btn-music {
+  background-color: var(--cor-rosa-medio);
+  color: var(--cor-branco);
+  font-size: 1.2rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn-music:hover {
+  background-color: var(--cor-laranja-claro);
+  transform: scale(1.1);
+}
+
+/* rodapé */
+.footer-flag {
+  background-color: var(--cor-laranja-claro);
+  color: var(--cor-laranja-escuro);
+  margin-top: auto;
+}
+
+/* disco girando */
+.spinning-record {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 100px;
+  height: 100px;
+  /* pode ajustar tamanho e posição */
+}
+
+.record-img {
+  width: 100%;
+  height: auto;
+  animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ajuste de responsividade */
+@media (max-width: 768px) {
+  .record-img { width: 70px; }
+  .album-cover { width: 180px; }
+}
